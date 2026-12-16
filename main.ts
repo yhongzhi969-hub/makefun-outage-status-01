@@ -3,6 +3,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Calm is the product at 3 A.M.: say what is happening, say the data is safe,
+// and let the coffee do the rest of the talking.
 const line =
   "03:00 — Production is napping, not dead. Engineers are awake, coffee is deployed, and your data is exactly where you left it.";
 
